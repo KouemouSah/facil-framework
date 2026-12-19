@@ -24,7 +24,7 @@ Ce guide vous permet d'exécuter les 7 tests skipped pour valider complètement 
 
 ```bash
 cd packages/backend
-psql "postgresql://postgres:taxasge-db25@db.bpdzfkymgydjxxwlctam.supabase.co:5432/postgres" -f scripts/setup_2fa_test_users.sql
+psql "postgresql://postgres:<MOT_DE_PASSE>@db.<REF_PROJET>.supabase.co:5432/postgres" -f scripts/setup_2fa_test_users.sql
 ```
 
 ## Étape 2 : Mettre à jour les constantes de test
